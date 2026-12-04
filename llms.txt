@@ -1,0 +1,33 @@
+# Cial.ai
+
+> Cial.ai is an Android voice assistant that turns speech into clean, ready to send text in any app. Speak Hindi, Tamil, Telugu, Malayalam, Kannada or English and insert polished text into any text field with one tap.
+
+## What it does
+
+Tap into any text field in any app and a small microphone bubble appears. Speak in your language, watch the live transcript, review the polished text, and tap Insert. Transcription happens on the device. With your own API key, Cial.ai optionally rewrites the dictation into polished, ready to send text before you insert it; without a key it inserts your words exactly as transcribed.
+
+## Key features
+
+- Works in any app: WhatsApp, Gmail, LinkedIn or any other text field, through an Android accessibility service the user enables themselves
+- Speech in Hindi, Tamil, Telugu, Malayalam, Kannada or English, transcribed on device
+- Optional AI polish with your own API key: OpenRouter, OpenAI, Google Gemini, or any OpenAI-compatible chat completions endpoint
+- The API key is stored only in the app's private storage on the device and is sent only to the provider you picked, over HTTPS
+- The bubble only appears while a text field is focused. Android 8.0 or newer, installed from the release APK
+
+## Who it is for
+
+People who think and speak in an Indian language but have to type in English, and anyone who finds English typing slow.
+
+## Tech stack
+
+Kotlin, Android. License: MIT.
+
+## Links
+
+- Repository: https://github.com/RahilSahu/cial-ai
+
+## Author
+Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
